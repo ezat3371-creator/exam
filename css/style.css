@@ -1536,9 +1536,6 @@
 
 /* ── RESPONSIVE ── */
 @media (max-width: 991.98px) {
-
-  /* Properties mega dropdown: stop floating as a fixed 950px panel,
-     let it sit inline under the toggled menu and stack its 4 columns */
   #mainNav .dropdown-menu {
     position: static;
     min-width: 100%;
@@ -1556,17 +1553,11 @@
     margin-bottom: 1.25rem;
   }
 
-  /* Hero: fixed backgrounds are unreliable/janky on touch devices,
-     and a locked 100vh fights mobile browser address-bar resizing */
   .hero {
     background-attachment: scroll;
     min-height: auto;
     padding: 110px 0 70px;
   }
-
-  /* Service section stat badges: the original left:-50px / left:280px / left:260px
-     values assume a wide desktop column. Below lg the column is narrower,
-     so anchor every badge safely inside the image's bottom-right corner instead */
   .svc-stat-badge1,
   .svc-stat-badge2,
   .svc-stat-badge3,
@@ -1581,17 +1572,14 @@
     width: 100%;
   }
 
-  /* Footer bottom bar: 12rem side margins were designed for very wide screens */
   .elite-footer-bottom {
     margin-left: 2rem;
     margin-right: 2rem;
   }
 }
 
-/* ── Phones (≤ 767.98px) ── */
 @media (max-width: 767.98px) {
 
-  /* Mega dropdown: one column instead of two on narrow phones */
   #mainNav .dropdown-menu {
     padding: 1rem !important;
   }
@@ -1600,19 +1588,15 @@
     max-width: 100%;
   }
 
-  /* Search card: desktop padding feels heavy on a small screen */
   .search-card {
     padding: 1.25rem 1.25rem;
   }
 
-  /* Service tabs: 5 tabs already wrap by default (Bootstrap's .nav is flex-wrap),
-     this just tightens the spacing so the wrap looks intentional, not cramped */
   .svc-tab-nav .nav-link2 {
     padding: 0.55rem 0.75rem;
     font-size: 0.85rem;
   }
 
-  /* Testimonial carousel: shrink the prev/next circles a touch on phones */
   .testi-btn {
     width: 36px;
     height: 36px;
@@ -1621,8 +1605,6 @@
   .testi-card {
     padding: 1.75rem 1.25rem;
   }
-
-  /* Footer bottom bar: near-zero side margin on phones */
   .elite-footer-bottom {
     margin-left: 0.75rem;
     margin-right: 0.75rem;
